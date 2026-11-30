@@ -1,0 +1,44 @@
+html, body {
+    height: 100%;
+    margin: 0;
+    overflow-y: hidden;
+}
+
+body {
+    overflow-x: hidden;
+}
+
+.bslib-page-navbar {
+    height: 100vh;
+    overflow: hidden;
+}
+
+.tab-content {
+    height: calc(100vh - 60px);
+    overflow: hidden;
+}
+
+.tab-pane {
+    height: 100%;
+    overflow: hidden;
+}
+
+.main-content {
+    height: 100%;
+    overflow: hidden;
+}
+
+.bslib-grid {
+    height: 100%;
+}
+
+.card {
+    height: 100%;
+    min-height: 0;
+    overflow: hidden;
+}
+
+.btn-generate-customer-profile {
+    background-color: salmon;
+    width: 25%;
+}
