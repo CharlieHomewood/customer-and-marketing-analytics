@@ -1,1 +1,1 @@
-# customer-analytics
+# customer-and-marketing-analytics
