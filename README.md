@@ -2,7 +2,7 @@
 
 Hello! Welcome to this series focusing on customer and marketing analytics.
 
-In this project, I'll be exploring a number of analysis techniques which can be used to solve real-world business problems relating to the customers and marketing efforts.
+In this project, I'll be exploring a number of analysis techniques which can be used to solve real-world business problems relating to their customers and marketing efforts.
 
 We'll be focusing on 3 core areas which businesses would think about in regards to their customers and marketing approaches: 
 
