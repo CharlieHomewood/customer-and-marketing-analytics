@@ -19,4 +19,5 @@ If you have any thoughts or suggestions you want to share, feel free to reach ou
 I hope you find this series interesting!
 
 Email: charliehomewood99@gmail.com
+
 LinkedIn: https://www.linkedin.com/in/charliehomewood/ 
